@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Indian Invoice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="invoice-container">
+    <div class="header">
+        <div>
+            <h1>TAX INVOICE</h1>
+            <div class="invoice-meta">
+                <p><strong>Invoice No:</strong> <input type="text" value="INV-2026-001" class="clean-input inline-input"></p>
+                <p><strong>Date:</strong> <span id="current-date"></span></p>
+            </div>
+        </div>
+        <div class="business-details">
+            <p><strong>Zenith Innovations Pvt. Ltd.</strong></p>
+            <p>Unit 402, Cyber Hub, Sector 62</p>
+            <p>Noida, Uttar Pradesh 201309</p>
+            <p>Email: billing@zenithinnovations.in</p>
+            <p>GSTIN: 09AAACA1234A1Z5</p>
+        </div>
+    </div>
+
+    <div class="client-details">
+        <h3>Billed To:</h3>
+        <input type="text" placeholder="Client / Company Name" class="clean-input">
+        <input type="text" placeholder="Client Address (e.g., Andheri East, Mumbai)" class="clean-input">
+        <input type="text" placeholder="Client GSTIN (Optional)" class="clean-input">
+    </div>
+
+    <table id="invoice-table">
+        <thead>
+            <tr>
+                <th>Description of Services / Goods</th>
+                <th width="15%">Qty</th>
+                <th width="20%">Rate (₹)</th>
+                <th width="20%">Amount (₹)</th>
+                <th width="10%" class="hide-on-print">Action</th>
+            </tr>
+        </thead>
+        <tbody id="invoice-body">
+            </tbody>
+    </table>
+
+    <button id="add-row-btn" class="btn hide-on-print">+ Add Item</button>
+
+    <div class="summary-section">
+        <div class="terms">
+            <h4>Terms & Conditions:</h4>
+            <p>1. Please pay within 15 days of receiving this invoice.</p>
+            <p>2. Make all cheques payable to Zenith Innovations Pvt. Ltd.</p>
+        </div>
+        <div class="totals">
+            <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+            <p>GST (18%): ₹<span id="tax">0.00</span></p>
+            <h3>Grand Total: ₹<span id="grand-total">0.00</span></h3>
+        </div>
+    </div>
+
+    <button id="print-btn" class="btn primary-btn hide-on-print">Print / Save as PDF</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
